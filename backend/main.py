@@ -90,9 +90,11 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-    "http://localhost:8080",
-    "http://localhost:5173",
-],
+        "http://localhost:8080",
+        "http://localhost:5173",
+        "https://nimastruc-final.vercel.app",
+        "https://nimastruc-final-f2716qxab-niharika31032005.vercel.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
